@@ -1,3 +1,5 @@
+![](https://github.com/Jausin01/Memory-Puzzle-Card-made-with-Raylib-and-C-/blob/main/Gameplay.gif)
+
 A simple Memory Card Game made in C++ using Raylib.
 
 ## About
